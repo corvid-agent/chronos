@@ -1,0 +1,24 @@
+{
+  "name": "@corvid-agent/chronos",
+  "version": "1.0.0",
+  "description": "Duration parsing, formatting, and arithmetic. Parse \"2h30m\" to ms and back.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "bun test",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": ["duration", "time", "parse", "format", "ms", "typescript", "chronos"],
+  "author": "corvid-agent",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/corvid-agent/chronos.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/bun": "latest"
+  }
+}
