@@ -1,5 +1,9 @@
 # @corvid-agent/chronos
 
+[![CI](https://github.com/corvid-agent/chronos/actions/workflows/ci.yml/badge.svg)](https://github.com/corvid-agent/chronos/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/@corvid-agent/chronos)](https://www.npmjs.com/package/@corvid-agent/chronos)
+![zero deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+
 Duration parsing, formatting, and arithmetic. Parse human-readable durations like `"2h30m"` to milliseconds and back. Zero dependencies. TypeScript-first.
 
 ## Install
